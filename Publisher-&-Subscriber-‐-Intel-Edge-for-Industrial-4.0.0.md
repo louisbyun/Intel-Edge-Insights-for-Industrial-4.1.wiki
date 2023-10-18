@@ -1,0 +1,5 @@
+Publisher
+- Edge_Insights_for_Industrial_4.0.0/IEdgeInsights/IEdgeInsights/EdgeVideoAnalyticsMicroservice/evas/publisher.py
+
+Subscriber
+- Edge_Insights_for_Industrial_4.0.0/IEdgeInsights/IEdgeInsights/EdgeVideoAnalyticsMicroservice/evas/subscriber.py
