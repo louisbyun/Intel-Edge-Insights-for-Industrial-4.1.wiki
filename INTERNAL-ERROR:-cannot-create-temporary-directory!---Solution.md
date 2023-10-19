@@ -1,4 +1,5 @@
 System storage is full.
+
 df -h
 
 docker system prune -a -f
