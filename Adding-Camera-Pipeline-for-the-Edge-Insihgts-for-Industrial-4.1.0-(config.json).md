@@ -12,3 +12,6 @@ Note: HD Pro Webcam C920 (USB3.0 slot)
     },  
 </code>
 ```
+![Screenshot from 2023-10-11 15-32-20](https://github.com/louisbyun/Intel-Edge-Insights-for-Industrial-4.1/assets/55345082/4a59a59b-4395-4407-a5ee-82873e480bf8)
+
+
