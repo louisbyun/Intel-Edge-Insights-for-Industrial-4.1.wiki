@@ -1,4 +1,6 @@
-Path: {MYPATH}/Edge_Insights_for_Industrial_4.1.0/IEdgeInsights/EdgeVideoAnalyticsMicroservice/eii/config.json
+Path 1: {MYPATH}/Edge_Insights_for_Industrial_4.1.0/IEdgeInsights/EdgeVideoAnalyticsMicroservice/eii/config.json
+Path 2: {MYPATH}/Edge_Insights_for_Industrial_4.1.0/IEdgeInsights/build/eii/eii_config.json
+
 Type: USB (V4l2) Camera
 Note: HD Pro Webcam C920 (USB3.0 slot)
 
