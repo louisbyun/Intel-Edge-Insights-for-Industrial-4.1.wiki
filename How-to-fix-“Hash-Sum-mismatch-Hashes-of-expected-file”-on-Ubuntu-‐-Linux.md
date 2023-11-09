@@ -23,7 +23,8 @@ Reboot the Debian/Ubuntu Linux when critical updates including a new kernel inst
 
 `sudo apt-get update -o Acquire::CompressionTypes::Order::=gz`
 
-=================================================================
+
+*****************************************************************
 
 `sudo cp -r /var/lib/apt/lists/ /var/lib/apt/listscopy`
 
