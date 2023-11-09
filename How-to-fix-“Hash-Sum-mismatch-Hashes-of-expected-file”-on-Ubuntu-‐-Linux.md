@@ -21,4 +21,4 @@ Reboot the Debian/Ubuntu Linux when critical updates including a new kernel inst
 
 `reboot`
 
-sudo apt-get update -o Acquire::CompressionTypes::Order::=gz
+`sudo apt-get update -o Acquire::CompressionTypes::Order::=gz`
