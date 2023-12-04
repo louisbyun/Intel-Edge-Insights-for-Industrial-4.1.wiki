@@ -1,4 +1,5 @@
 '''
+<code>
 {
     "type": "GStreamer",
     "template": [
@@ -6,4 +7,5 @@
     ],
     "description": "USB Camera Stream"
 }
+</code>
 '''
